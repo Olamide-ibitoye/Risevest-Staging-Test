@@ -1,0 +1,20 @@
+{
+  "name": "risevest-playwright-qa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automated tests for Risevest Web App using Playwright (JavaScript)",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report",
+    "test:chromium": "playwright test --project=chromium --workers=1",
+    "test:firefox": "playwright test --project=firefox --workers=1",
+    "test:all": "playwright test",
+    "test:cross": "npm run test:chromium && npm run test:firefox"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "dotenv": "^16.4.5"
+  }
+}
