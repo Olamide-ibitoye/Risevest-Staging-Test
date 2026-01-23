@@ -32,7 +32,7 @@ npx playwright install
 Create an environment file:
 
 - Copy `.env.example` to `.env`
-- Update values if needed
+  
 
 ## 3) Run tests
 
